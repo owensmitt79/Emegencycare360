@@ -12,7 +12,6 @@ import {
   DropdownMenuSeparator,
   DropdownMenuLabel
 } from '@/components/ui/dropdown-menu';
-import LanguageSwitcher from '@/components/LanguageSwitcher.jsx';
 import { useAuth } from '@/contexts/AuthContext.jsx';
 import { useTranslation } from '@/contexts/TranslationContext.jsx';
 
@@ -92,7 +91,6 @@ const Header = () => {
           </nav>
 
           <div className="hidden lg:flex items-center gap-3">
-            <LanguageSwitcher />
 
             {isAuthenticated ? (
               <div className="flex items-center gap-2">

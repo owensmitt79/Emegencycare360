@@ -5,7 +5,6 @@ import { Helmet } from 'react-helmet';
 import { toast } from 'sonner';
 import { useAdminAuth } from '@/contexts/AdminAuthContext.jsx';
 import { Shield, Eye, EyeOff } from 'lucide-react';
-import { motion } from 'framer-motion';
 import Logo from '@/components/Logo.jsx';
 
 const AdminLoginPage = () => {
@@ -54,21 +53,6 @@ const AdminLoginPage = () => {
 
       <div className="relative min-h-screen flex flex-col font-sans selection:bg-green-100 selection:text-green-900 bg-[#0A3B24]">
         
-        {/* Animated Background Effect */}
-        <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
-          <motion.div 
-            animate={{ scale: [1, 1.2, 1], opacity: [0.15, 0.3, 0.15] }}
-            transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute -top-[20%] -left-[10%] w-[60%] h-[60%] rounded-full bg-gradient-to-br from-[#0F5132] to-blue-600 blur-[120px] mix-blend-screen"
-          />
-          <motion.div 
-            animate={{ scale: [1, 1.3, 1], opacity: [0.15, 0.25, 0.15] }}
-            transition={{ duration: 10, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-            className="absolute top-[30%] -right-[10%] w-[50%] h-[60%] rounded-full bg-gradient-to-tl from-blue-600 to-[#0F5132] blur-[120px] mix-blend-screen"
-          />
-          <div className="absolute inset-0 bg-slate-900/40 backdrop-blur-[1px]"></div>
-        </div>
-
         {/* Simple Header */}
         <div className="relative z-10 w-full px-8 py-6 flex items-center justify-between">
           <div className="flex items-center gap-2">
@@ -82,12 +66,7 @@ const AdminLoginPage = () => {
 
         {/* Main Content Area */}
         <div className="relative z-10 flex-1 flex flex-col items-center justify-center px-4 pb-20">
-          <motion.div 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-            className="w-full max-w-md bg-white rounded-[24px] shadow-2xl p-8 md:p-10 border border-gray-100"
-          >
+          <div className="w-full max-w-md bg-white rounded-2xl shadow-xl p-8 md:p-10 border border-gray-100">
             <div className="text-center mb-8">
               <div className="flex items-center justify-center mx-auto mb-6">
                 <Logo className="w-28 h-28" />
@@ -167,7 +146,7 @@ const AdminLoginPage = () => {
               </Link>
             </div>
 
-          </motion.div>
+          </div>
         </div>
       </div>
     </>
