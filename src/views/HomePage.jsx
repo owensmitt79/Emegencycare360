@@ -95,7 +95,7 @@ const HomePage = () => {
             <div className="absolute inset-0 bg-gradient-to-r from-black/80 to-black/60"></div>
           </div>
 
-          <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
+          <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-left">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
@@ -104,7 +104,7 @@ const HomePage = () => {
               <h1 className="text-white mb-6 text-balance text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight">
                 {t('hero_title')}
               </h1>
-              <p className="text-xl text-white/90 mb-12 max-w-3xl mx-auto leading-relaxed">
+              <p className="text-xl text-white/90 mb-12 max-w-2xl leading-relaxed">
                 {t('hero_subtitle')}
               </p>
 
@@ -112,7 +112,7 @@ const HomePage = () => {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.2 }}
-                className="flex justify-center"
+                className="flex justify-start"
               >
                 <DropdownMenu>
                   <DropdownMenuTrigger asChild>
