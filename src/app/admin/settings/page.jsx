@@ -1,8 +1,9 @@
 'use client';
 import dynamic from 'next/dynamic';
+import AdminGuard from '@/components/AdminGuard.jsx';
 
-const PlatformSettingsPage = dynamic(() => import('@/views/PlatformSettingsPage.jsx'), {
-  ssr: false,
-});
+const Page = dynamic(() => import('@/views/PlatformSettingsPage.jsx'), { ssr: false });
 
-export default PlatformSettingsPage;
+export default function AdminPage() {
+  return <AdminGuard><Page /></AdminGuard>;
+}

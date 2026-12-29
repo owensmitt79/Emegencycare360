@@ -18,7 +18,8 @@ export async function POST(req) {
       return NextResponse.json({ error: 'An account with this email already exists.' }, { status: 409 });
     }
 
-    const userRole = role || 'patient';
+    // Public signup can never create privileged accounts.
+    const userRole = role === 'doctor' ? 'doctor' : 'patient';
     const verificationToken = crypto.randomBytes(32).toString('hex');
     const verificationTokenExpires = new Date(Date.now() + 24 * 60 * 60 * 1000);
 

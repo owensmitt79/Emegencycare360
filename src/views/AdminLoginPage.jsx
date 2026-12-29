@@ -120,9 +120,9 @@ const AdminLoginPage = () => {
                   <label className="block text-sm font-bold text-gray-700" htmlFor="admin-password">
                     Password
                   </label>
-                  <a href="#" className="text-sm font-bold text-[#219653] hover:text-[#1e874b] transition-colors">
+                  <Link href="/admin/forgot-password" className="text-sm font-bold text-[#219653] hover:text-[#1e874b] transition-colors">
                     Forgot password?
-                  </a>
+                  </Link>
                 </div>
                 <div className="relative">
                   <input

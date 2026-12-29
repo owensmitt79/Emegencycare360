@@ -78,3 +78,24 @@ export const sendVerificationEmail = async (email, token, fullName) => {
     throw error;
   }
 };
+
+export const sendPasswordResetEmail = async (email, token, fullName) => {
+  const tx = await getTransporter();
+  const baseUrl = process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000';
+  const resetUrl = `${baseUrl}/admin/reset-password?token=${token}`;
+  const info = await tx.sendMail({
+    from: '"EmergencyCare 360" <noreply@emergencycare360.com>',
+    to: email,
+    subject: 'Reset Your Admin Password - EmergencyCare 360',
+    html: `<div style="font-family: Arial, sans-serif; max-width: 600px; margin: auto; padding: 20px;">
+      <p>Hello ${fullName || 'Admin'},</p>
+      <p>We received a request to reset your admin password. This link expires in 1 hour.</p>
+      <p><a href="${resetUrl}">Reset my password</a></p>
+      <p style="word-break: break-all;">${resetUrl}</p>
+      <p>If you did not request this, you can ignore this email.</p>
+    </div>`,
+  });
+  const previewUrl = nodemailer.getTestMessageUrl(info);
+  if (previewUrl) console.log(`Ethereal preview: ${previewUrl}`);
+  return info;
+};

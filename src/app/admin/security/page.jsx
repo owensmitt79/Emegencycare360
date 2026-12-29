@@ -1,8 +1,9 @@
 'use client';
 import dynamic from 'next/dynamic';
+import AdminGuard from '@/components/AdminGuard.jsx';
 
-const SystemSecurityPage = dynamic(() => import('@/views/SystemSecurityPage.jsx'), {
-  ssr: false,
-});
+const Page = dynamic(() => import('@/views/SystemSecurityPage.jsx'), { ssr: false });
 
-export default SystemSecurityPage;
+export default function AdminPage() {
+  return <AdminGuard><Page /></AdminGuard>;
+}

@@ -1,3 +1,9 @@
 'use client';
-import AdminDashboardPage from '@/views/AdminDashboardPage.jsx';
-export default AdminDashboardPage;
+import dynamic from 'next/dynamic';
+import AdminGuard from '@/components/AdminGuard.jsx';
+
+const Page = dynamic(() => import('@/views/AdminDashboardPage.jsx'), { ssr: false });
+
+export default function AdminPage() {
+  return <AdminGuard><Page /></AdminGuard>;
+}
