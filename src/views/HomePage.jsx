@@ -69,9 +69,15 @@ const HomePage = () => {
 
       <main className="bg-white text-[#111312]">
         {/* Hero */}
-        <section className="border-b border-[#E2E9E4]">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-            <div>
+        <section className="relative border-b border-[#E2E9E4] overflow-hidden">
+          <img
+            src="/api/hero-image"
+            alt="Emergency medical team responding to a call"
+            className="absolute inset-y-0 right-0 h-full w-full lg:w-1/2 object-cover"
+          />
+          <div className="absolute inset-0 bg-white lg:bg-gradient-to-r lg:from-white lg:via-white/95 lg:to-transparent pointer-events-none" />
+          <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 md:py-20 min-h-[80vh] flex items-center">
+            <div className="max-w-xl bg-white/85 lg:bg-transparent p-6 lg:p-0">
             <p className="text-[13px] font-semibold uppercase tracking-[0.18em] text-[#0F5132] mb-6">
               Emergency medical services
             </p>
@@ -119,13 +125,6 @@ const HomePage = () => {
                 <dd className="text-[13px] text-[#3C433F] mt-1">Response, care, coverage</dd>
               </div>
             </dl>
-            </div>
-            <div className="relative">
-              <img
-                src="/api/hero-image"
-                alt="Emergency medical team responding to a call"
-                className="w-full aspect-square object-cover rounded-2xl"
-              />
             </div>
           </div>
         </section>
