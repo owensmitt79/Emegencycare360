@@ -100,7 +100,7 @@ const ChatInterface = () => {
             value={inputValue}
             onChange={(e) => setInputValue(e.target.value)}
             placeholder="Type your message..."
-            className="flex-1 rounded-full bg-muted/50 border-transparent focus-visible:ring-[#3B82F6]"
+            className="flex-1 rounded-full bg-muted/50 border-transparent focus-visible:ring-[#1B6B45]"
           />
           <Button 
             type="submit" 

@@ -30,10 +30,10 @@ export default function AdminForgotPasswordPage() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-[#0f172a] px-4">
+    <div className="min-h-screen flex items-center justify-center bg-[#0A3B24] px-4">
       <div className="w-full max-w-md bg-white rounded-[24px] shadow-2xl p-8">
         <div className="flex items-center gap-2 mb-6">
-          <Shield className="w-6 h-6 text-[#219653]" />
+          <Shield className="w-6 h-6 text-[#0F5132]" />
           <h1 className="text-2xl font-extrabold text-gray-900">Reset admin password</h1>
         </div>
         {sent ? (
@@ -43,15 +43,15 @@ export default function AdminForgotPasswordPage() {
             <p className="text-sm text-gray-500">Enter the admin account email and we will send a reset link.</p>
             <input type="email" required value={email} onChange={(e) => setEmail(e.target.value)}
               placeholder="admin@example.com"
-              className="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 text-sm focus:outline-none focus:border-[#219653]" />
+              className="w-full px-4 py-3 rounded-xl bg-gray-50 border border-gray-200 text-sm focus:outline-none focus:border-[#0F5132]" />
             <button type="submit" disabled={loading}
-              className="w-full py-3 rounded-xl font-bold text-white text-sm bg-[#219653] hover:bg-[#1e874b] disabled:opacity-70">
+              className="w-full py-3 rounded-xl font-bold text-white text-sm bg-[#0F5132] hover:bg-[#0A3B24] disabled:opacity-70">
               {loading ? 'Sending…' : 'Send reset link'}
             </button>
           </form>
         )}
         <div className="mt-6 text-center text-sm">
-          <Link href="/admin/login" className="text-[#219653] font-bold">Back to admin login</Link>
+          <Link href="/admin/login" className="text-[#0F5132] font-bold">Back to admin login</Link>
         </div>
       </div>
     </div>

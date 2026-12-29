@@ -77,7 +77,7 @@ const CallInterface = () => {
         )}
 
         {callState === 'active' && (
-          <div className="flex items-center gap-2 text-[#3B82F6] font-mono text-xl mb-12 bg-[#3B82F6]/10 px-4 py-2 rounded-full">
+          <div className="flex items-center gap-2 text-[#1B6B45] font-mono text-xl mb-12 bg-[#1B6B45]/10 px-4 py-2 rounded-full">
             <Clock className="w-5 h-5" />
             {formatTime(duration)}
           </div>

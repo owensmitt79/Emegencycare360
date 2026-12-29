@@ -164,7 +164,7 @@ const EmergencyRequestStatus = () => {
 
                   {/* Ambulance Location */}
                   {ambulance?.current_latitude && (
-                    <Marker position={[ambulance.current_latitude, ambulance.current_longitude]} icon={createDotIcon('#3b82f6')}>
+                    <Marker position={[ambulance.current_latitude, ambulance.current_longitude]} icon={createDotIcon('#1B6B45')}>
                       <Popup>Assigned Ambulance</Popup>
                     </Marker>
                   )}

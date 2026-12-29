@@ -150,7 +150,7 @@ const DoctorLoginPage = () => {
         {/* Simple Header */}
         <div className="w-full px-8 py-6 border-b border-gray-100 flex items-center justify-between bg-white">
           <div className="flex items-center gap-2">
-            <Stethoscope className="w-6 h-6 text-[#2563eb]" />
+            <Stethoscope className="w-6 h-6 text-[#0F5132]" />
             <span className="font-bold text-gray-900 text-lg tracking-tight">Emergencycare360</span>
           </div>
           <Link to="/" className="text-sm font-semibold text-gray-500 hover:text-gray-900 transition-colors">
@@ -180,7 +180,7 @@ const DoctorLoginPage = () => {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="doctor@example.com"
-                  className="w-full px-4 py-3 rounded-md bg-white border border-gray-200 text-gray-900 text-sm placeholder-gray-400 focus:outline-none focus:border-[#2563eb] focus:ring-1 focus:ring-[#2563eb] transition-all"
+                  className="w-full px-4 py-3 rounded-md bg-white border border-gray-200 text-gray-900 text-sm placeholder-gray-400 focus:outline-none focus:border-[#0F5132] focus:ring-1 focus:ring-[#0F5132] transition-all"
                 />
               </div>
 
@@ -190,7 +190,7 @@ const DoctorLoginPage = () => {
                   <label className="block text-sm font-semibold text-gray-700" htmlFor="doctor-password">
                     Password
                   </label>
-                  <a href="#" className="text-sm font-medium text-[#2563eb] hover:text-[#1d4ed8] transition-colors">
+                  <a href="#" className="text-sm font-medium text-[#0F5132] hover:text-[#0A3B24] transition-colors">
                     Forgot password?
                   </a>
                 </div>
@@ -203,7 +203,7 @@ const DoctorLoginPage = () => {
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     placeholder="••••••••"
-                    className="w-full pl-4 pr-12 py-3 rounded-md bg-white border border-gray-200 text-gray-900 text-sm placeholder-gray-400 focus:outline-none focus:border-[#2563eb] focus:ring-1 focus:ring-[#2563eb] transition-all"
+                    className="w-full pl-4 pr-12 py-3 rounded-md bg-white border border-gray-200 text-gray-900 text-sm placeholder-gray-400 focus:outline-none focus:border-[#0F5132] focus:ring-1 focus:ring-[#0F5132] transition-all"
                   />
                   <button
                     type="button"
@@ -220,7 +220,7 @@ const DoctorLoginPage = () => {
                 type="submit"
                 disabled={isLoading || isProcessingQuickAuth}
                 id="doctor-login-btn"
-                className="w-full flex items-center justify-center gap-2 py-3.5 rounded-md font-bold text-white text-sm bg-[#2563eb] hover:bg-[#1d4ed8] transition-colors disabled:opacity-70 disabled:cursor-not-allowed mt-4"
+                className="w-full flex items-center justify-center gap-2 py-3.5 rounded-md font-bold text-white text-sm bg-[#0F5132] hover:bg-[#0A3B24] transition-colors disabled:opacity-70 disabled:cursor-not-allowed mt-4"
               >
                 {isLoading ? (
                   <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin" />
@@ -246,7 +246,7 @@ const DoctorLoginPage = () => {
               disabled={isLoading || isProcessingQuickAuth}
             >
               {isProcessingQuickAuth ? (
-                <Loader2 className="w-4 h-4 animate-spin text-[#2563eb] mr-1" />
+                <Loader2 className="w-4 h-4 animate-spin text-[#0F5132] mr-1" />
               ) : (
                 <Chrome className="w-4 h-4 text-gray-500 mr-1" />
               )}
@@ -256,7 +256,7 @@ const DoctorLoginPage = () => {
             <div className="mt-8 pt-6 border-t border-gray-100 flex flex-col items-center justify-center gap-3 text-sm text-gray-500 font-medium">
               <div>
                 Not registered yet?{' '}
-                <Link to="/doctors/register" className="text-[#2563eb] hover:text-[#1d4ed8] transition-colors">
+                <Link to="/doctors/register" className="text-[#0F5132] hover:text-[#0A3B24] transition-colors">
                   Apply to join
                 </Link>
               </div>
@@ -289,7 +289,7 @@ const DoctorLoginPage = () => {
 
             <div className="flex items-center gap-3 mb-6 pr-8">
               <div className="w-10 h-10 bg-blue-50 rounded-full flex items-center justify-center">
-                <Chrome className="w-5 h-5 text-[#2563eb]" />
+                <Chrome className="w-5 h-5 text-[#0F5132]" />
               </div>
               <div>
                 <h3 className="text-lg font-bold text-gray-900 flex items-center gap-1.5">
@@ -312,7 +312,7 @@ const DoctorLoginPage = () => {
                       {account.initial}
                     </div>
                     <div>
-                      <p className="font-semibold text-sm text-gray-900 group-hover:text-[#2563eb] transition-colors duration-200">
+                      <p className="font-semibold text-sm text-gray-900 group-hover:text-[#0F5132] transition-colors duration-200">
                         {account.fullName}
                       </p>
                       <p className="text-xs text-gray-500 font-mono">
@@ -320,7 +320,7 @@ const DoctorLoginPage = () => {
                       </p>
                     </div>
                   </div>
-                  <ArrowRight className="w-4 h-4 text-gray-400 group-hover:text-[#2563eb] transition-all group-hover:translate-x-1 duration-200" />
+                  <ArrowRight className="w-4 h-4 text-gray-400 group-hover:text-[#0F5132] transition-all group-hover:translate-x-1 duration-200" />
                 </button>
               ))}
               {liveAccounts.length === 0 && (
@@ -351,18 +351,18 @@ const DoctorLoginPage = () => {
                 className="w-full flex items-center gap-3 p-3 rounded-xl hover:bg-gray-50 text-left transition-colors group mt-2"
                 onClick={handleGenerateTestAccounts}
               >
-                <div className="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-[#2563eb] font-bold group-hover:scale-105 transition-transform">
+                <div className="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-[#0F5132] font-bold group-hover:scale-105 transition-transform">
                   <Sparkles className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="font-semibold text-sm text-gray-900 group-hover:text-[#2563eb] transition-colors">Generate Fresh Test Accounts</p>
+                  <p className="font-semibold text-sm text-gray-900 group-hover:text-[#0F5132] transition-colors">Generate Fresh Test Accounts</p>
                   <p className="text-xs text-gray-500">Auto-create new Patient, Doctor & Dispatcher</p>
                 </div>
               </button>
             </div>
 
             <p className="text-[10px] text-gray-400 mt-6 text-center leading-relaxed px-4">
-              To proceed automatically, Google or your Device Manager will share your name, email address, language preference, and profile picture with Emergencycare360. Review our <a href="#" className="underline text-[#2563eb] hover:text-[#1d4ed8]">Privacy Policy</a>.
+              To proceed automatically, Google or your Device Manager will share your name, email address, language preference, and profile picture with Emergencycare360. Review our <a href="#" className="underline text-[#0F5132] hover:text-[#0A3B24]">Privacy Policy</a>.
             </p>
           </div>
         </div>

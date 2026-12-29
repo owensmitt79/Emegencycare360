@@ -16,7 +16,20 @@ module.exports = {
       },
     },
     extend: {
+      fontFamily: {
+        sans: ['var(--font-jakarta)', 'system-ui', 'sans-serif'],
+        display: ['var(--font-newsreader)', 'Georgia', 'serif'],
+        mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'],
+      },
       colors: {
+        brand: {
+          DEFAULT: "#0F5132",
+          dark: "#0A3B24",
+          ink: "#111312",
+          cream: "#E7E3D8",
+          mint: "#DCF2E6",
+          mist: "#FAFDFB",
+        },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

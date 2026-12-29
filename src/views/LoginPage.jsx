@@ -139,7 +139,7 @@ const LoginPage = () => {
       <div className="max-w-md w-full space-y-8 bg-white p-10 rounded-2xl shadow-xl border border-slate-100">
         <div className="text-center">
           <div className="mx-auto h-12 w-12 bg-blue-50 rounded-full flex items-center justify-center mb-5">
-            <UserCircle className="h-6 w-6 text-[#2563eb]" />
+            <UserCircle className="h-6 w-6 text-[#0F5132]" />
           </div>
           <h2 className="text-3xl font-extrabold text-slate-900 tracking-tight">Welcome Back</h2>
           <p className="mt-2 text-sm text-slate-500 font-medium">
@@ -160,13 +160,13 @@ const LoginPage = () => {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="name@example.com"
-                className="w-full px-4 py-3 rounded-md bg-white border border-slate-200 text-slate-900 text-sm focus:outline-none focus:border-[#2563eb] focus:ring-1 focus:ring-[#2563eb] transition-all"
+                className="w-full px-4 py-3 rounded-md bg-white border border-slate-200 text-slate-900 text-sm focus:outline-none focus:border-[#0F5132] focus:ring-1 focus:ring-[#0F5132] transition-all"
               />
             </div>
             <div className="space-y-2">
               <div className="flex items-center justify-between">
                 <Label htmlFor="password" className="text-sm font-semibold text-slate-700">Password</Label>
-                <a href="#" className="text-sm font-semibold text-[#2563eb] hover:text-[#1d4ed8] hover:underline transition-all">
+                <a href="#" className="text-sm font-semibold text-[#0F5132] hover:text-[#0A3B24] hover:underline transition-all">
                   Forgot password?
                 </a>
               </div>
@@ -179,14 +179,14 @@ const LoginPage = () => {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
-                className="w-full px-4 py-3 rounded-md bg-white border border-slate-200 text-slate-900 text-sm focus:outline-none focus:border-[#2563eb] focus:ring-1 focus:ring-[#2563eb] transition-all"
+                className="w-full px-4 py-3 rounded-md bg-white border border-slate-200 text-slate-900 text-sm focus:outline-none focus:border-[#0F5132] focus:ring-1 focus:ring-[#0F5132] transition-all"
               />
             </div>
           </div>
 
           <Button
             type="submit"
-            className="w-full py-3.5 bg-[#2563eb] hover:bg-[#1d4ed8] text-white font-bold rounded-lg transition-colors shadow-sm disabled:opacity-70 disabled:cursor-not-allowed text-sm"
+            className="w-full py-3.5 bg-[#0F5132] hover:bg-[#0A3B24] text-white font-bold rounded-lg transition-colors shadow-sm disabled:opacity-70 disabled:cursor-not-allowed text-sm"
             disabled={loading || isProcessingQuickAuth}
           >
             {loading ? 'Signing in...' : 'Sign in'}
@@ -210,7 +210,7 @@ const LoginPage = () => {
           disabled={loading || isProcessingQuickAuth}
         >
           {isProcessingQuickAuth ? (
-            <Loader2 className="w-4 h-4 animate-spin text-[#2563eb] mr-1" />
+            <Loader2 className="w-4 h-4 animate-spin text-[#0F5132] mr-1" />
           ) : (
             <svg className="w-4 h-4 mr-1" viewBox="0 0 24 24">
               <path
@@ -237,14 +237,14 @@ const LoginPage = () => {
         <div className="mt-8 border-t border-slate-100 pt-6 text-center space-y-3">
           <p className="text-sm text-slate-500 font-medium">
             Don't have an account?{' '}
-            <Link to="/signup" className="font-bold text-[#2563eb] hover:text-[#1d4ed8] hover:underline transition-all">
+            <Link to="/signup" className="font-bold text-[#0F5132] hover:text-[#0A3B24] hover:underline transition-all">
               Create an account
             </Link>
           </p>
           
           <p className="text-xs text-slate-400 font-medium">
             Are you a medical professional?{' '}
-            <Link to="/doctors/login" className="font-bold text-[#2563eb] hover:text-[#1d4ed8] hover:underline transition-all">
+            <Link to="/doctors/login" className="font-bold text-[#0F5132] hover:text-[#0A3B24] hover:underline transition-all">
               Doctor Portal
             </Link>
           </p>
@@ -269,7 +269,7 @@ const LoginPage = () => {
 
             <div className="flex items-center gap-3 mb-6 pr-8">
               <div className="w-10 h-10 bg-blue-50 rounded-full flex items-center justify-center">
-                <Chrome className="w-5 h-5 text-[#2563eb]" />
+                <Chrome className="w-5 h-5 text-[#0F5132]" />
               </div>
               <div>
                 <h3 className="text-lg font-bold text-slate-900 flex items-center gap-1.5">
@@ -292,7 +292,7 @@ const LoginPage = () => {
                       {account.initial}
                     </div>
                     <div>
-                      <p className="font-semibold text-sm text-slate-900 group-hover:text-[#2563eb] transition-colors duration-200">
+                      <p className="font-semibold text-sm text-slate-900 group-hover:text-[#0F5132] transition-colors duration-200">
                         {account.fullName}
                       </p>
                       <p className="text-xs text-slate-500 font-mono">
@@ -300,7 +300,7 @@ const LoginPage = () => {
                       </p>
                     </div>
                   </div>
-                  <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-[#2563eb] transition-all group-hover:translate-x-1 duration-200" />
+                  <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-[#0F5132] transition-all group-hover:translate-x-1 duration-200" />
                 </button>
               ))}
               {liveAccounts.length === 0 && (
@@ -331,18 +331,18 @@ const LoginPage = () => {
                 className="w-full flex items-center gap-3 p-3 rounded-xl hover:bg-slate-50 text-left transition-colors group mt-2"
                 onClick={handleGenerateTestAccounts}
               >
-                <div className="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-[#2563eb] font-bold group-hover:scale-105 transition-transform">
+                <div className="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-[#0F5132] font-bold group-hover:scale-105 transition-transform">
                   <Sparkles className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="font-semibold text-sm text-slate-900 group-hover:text-[#2563eb] transition-colors">Generate Fresh Test Accounts</p>
+                  <p className="font-semibold text-sm text-slate-900 group-hover:text-[#0F5132] transition-colors">Generate Fresh Test Accounts</p>
                   <p className="text-xs text-slate-500">Auto-create new Patient, Doctor & Dispatcher</p>
                 </div>
               </button>
             </div>
 
             <p className="text-[10px] text-slate-400 mt-6 text-center leading-relaxed px-4">
-              To proceed automatically, Google or your Device Manager will share your name, email address, language preference, and profile picture with Emergencycare360. Review our <a href="#" className="underline text-[#2563eb] hover:text-[#1d4ed8]">Privacy Policy</a>.
+              To proceed automatically, Google or your Device Manager will share your name, email address, language preference, and profile picture with Emergencycare360. Review our <a href="#" className="underline text-[#0F5132] hover:text-[#0A3B24]">Privacy Policy</a>.
             </p>
           </div>
         </div>

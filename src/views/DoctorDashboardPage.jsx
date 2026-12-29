@@ -16,7 +16,7 @@ import {
 
 // ── Helpers ──────────────────────────────────────────────────────────────────
 
-const StatCard = ({ icon: Icon, label, value, sub, color = '#3b82f6', dark }) => (
+const StatCard = ({ icon: Icon, label, value, sub, color = '#1B6B45', dark }) => (
   <div
     className="rounded-2xl p-5 flex flex-col gap-3 border transition-all duration-300 hover:scale-[1.02]"
     style={{
@@ -47,7 +47,7 @@ const ToggleSwitch = ({ checked, onChange }) => (
   <button
     onClick={() => onChange(!checked)}
     className="relative w-12 h-6 rounded-full transition-all duration-300 focus:outline-none"
-    style={{ background: checked ? 'linear-gradient(90deg, #3b82f6, #06b6d4)' : 'rgba(255,255,255,0.1)' }}
+    style={{ background: checked ? 'linear-gradient(90deg, #1B6B45, #06b6d4)' : 'rgba(255,255,255,0.1)' }}
   >
     <span
       className="absolute top-1 left-1 w-4 h-4 bg-white rounded-full shadow transition-all duration-300"
@@ -56,7 +56,7 @@ const ToggleSwitch = ({ checked, onChange }) => (
   </button>
 );
 
-const Badge = ({ children, color = '#10b981' }) => (
+const Badge = ({ children, color = '#1B6B45' }) => (
   <span
     className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold"
     style={{ background: `${color}22`, color }}
@@ -102,7 +102,7 @@ const SAMPLE_REQUESTS = [
 const urgencyColors = {
   High: '#ef4444',
   Medium: '#f59e0b',
-  Low: '#10b981',
+  Low: '#1B6B45',
   Critical: '#8b5cf6',
 };
 
@@ -121,7 +121,7 @@ const PLANS = [
     period: 'one-time',
     description: 'Basic medical listing & profile verification.',
     features: ['Directory Listing', 'Chat Consultation', 'Standard Profiles'],
-    color: '#3b82f6',
+    color: '#1B6B45',
     gradient: 'from-blue-500/20 to-indigo-500/5',
   },
   {
@@ -199,7 +199,7 @@ const DoctorPaymentGate = ({ doctor, onSuccess, onLogout, isRenewal = false }) =
 
   return (
     <div className="min-h-screen flex items-center justify-center p-4 sm:p-6 lg:p-8" 
-      style={{ background: 'linear-gradient(135deg, #090d16 0%, #0f172a 100%)' }}>
+      style={{ background: 'linear-gradient(135deg, #090d16 0%, #0A3B24 100%)' }}>
       
       <div className="w-full max-w-6xl grid grid-cols-1 lg:grid-cols-3 gap-8 relative z-10">
         
@@ -410,7 +410,7 @@ const DoctorPaymentGate = ({ doctor, onSuccess, onLogout, isRenewal = false }) =
 };
 
 const planDetails = {
-  basic: { name: 'Basic Registration', price: '₦5,000', period: 'one-time', color: '#3b82f6' },
+  basic: { name: 'Basic Registration', price: '₦5,000', period: 'one-time', color: '#1B6B45' },
   monthly: { name: 'Starter Monthly', price: '₦10,000', period: 'month', color: '#06b6d4' },
   annual: { name: 'Premium Annual', price: '₦80,000', period: 'year', color: '#a855f7' },
   lifetime: { name: 'Lifetime Elite', price: '₦150,000', period: 'one-time', color: '#f59e0b' },
@@ -489,7 +489,7 @@ const DoctorDashboardPage = () => {
   if (authLoading) {
     return (
       <div className="min-h-screen flex items-center justify-center"
-        style={{ background: 'linear-gradient(135deg, #0f172a, #1e3a5f)' }}>
+        style={{ background: 'linear-gradient(135deg, #0A3B24, #1e3a5f)' }}>
         <div className="text-center">
           <div className="w-14 h-14 border-4 border-blue-500 border-t-transparent rounded-full animate-spin mx-auto mb-4" />
           <p className="text-slate-400">Loading your dashboard…</p>
@@ -502,7 +502,7 @@ const DoctorDashboardPage = () => {
   if (!localDoctor) {
     return (
       <div className="min-h-screen flex items-center justify-center"
-        style={{ background: 'linear-gradient(135deg, #0f172a, #1e3a5f)' }}>
+        style={{ background: 'linear-gradient(135deg, #0A3B24, #1e3a5f)' }}>
         <div className="text-center max-w-md px-4">
           <AlertCircle className="w-16 h-16 text-blue-400 mx-auto mb-4" />
           <h2 className="text-2xl font-bold text-white mb-2">Doctor Login Required</h2>
@@ -510,7 +510,7 @@ const DoctorDashboardPage = () => {
           <Link
             to="/doctors/login"
             className="inline-flex items-center gap-2 px-8 py-3 rounded-xl font-semibold text-white transition-all"
-            style={{ background: 'linear-gradient(135deg, #3b82f6, #06b6d4)' }}
+            style={{ background: 'linear-gradient(135deg, #1B6B45, #06b6d4)' }}
           >
             Go to Doctor Login <ChevronRight className="w-4 h-4" />
           </Link>
@@ -557,7 +557,7 @@ const DoctorDashboardPage = () => {
         <meta name="description" content="Doctor dashboard for managing consultations and availability." />
       </Helmet>
 
-      <div className="min-h-screen" style={{ background: 'linear-gradient(160deg, #0f172a 0%, #0f2340 60%, #111827 100%)' }}>
+      <div className="min-h-screen" style={{ background: 'linear-gradient(160deg, #0A3B24 0%, #0f2340 60%, #111827 100%)' }}>
 
         {/* ── Top Navigation Bar ─────────────────────────────────────────── */}
         <div
@@ -568,7 +568,7 @@ const DoctorDashboardPage = () => {
             {/* Brand */}
             <div className="flex items-center gap-3">
               <div className="w-8 h-8 rounded-lg flex items-center justify-center"
-                style={{ background: 'linear-gradient(135deg, #3b82f6, #06b6d4)' }}>
+                style={{ background: 'linear-gradient(135deg, #1B6B45, #06b6d4)' }}>
                 <Stethoscope className="w-4 h-4 text-white" />
               </div>
               <span className="text-white font-bold text-sm hidden sm:block">Emergencycare360</span>
@@ -589,7 +589,7 @@ const DoctorDashboardPage = () => {
                   onClick={() => setActiveTab(id)}
                   className="flex items-center gap-1.5 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200"
                   style={{
-                    background: activeTab === id ? 'linear-gradient(135deg, #3b82f6, #06b6d4)' : 'transparent',
+                    background: activeTab === id ? 'linear-gradient(135deg, #1B6B45, #06b6d4)' : 'transparent',
                     color: activeTab === id ? 'white' : '#94a3b8',
                   }}
                 >
@@ -620,11 +620,11 @@ const DoctorDashboardPage = () => {
               <div className="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-xl border"
                 style={{
                   background: isOnline ? 'rgba(16,185,129,0.1)' : 'rgba(239,68,68,0.1)',
-                  borderColor: isOnline ? '#10b98133' : '#ef444433',
+                  borderColor: isOnline ? '#1B6B4533' : '#ef444433',
                 }}>
                 <span className="w-2 h-2 rounded-full animate-pulse"
-                  style={{ background: isOnline ? '#10b981' : '#ef4444' }} />
-                <span className="text-xs font-semibold" style={{ color: isOnline ? '#10b981' : '#ef4444' }}>
+                  style={{ background: isOnline ? '#1B6B45' : '#ef4444' }} />
+                <span className="text-xs font-semibold" style={{ color: isOnline ? '#1B6B45' : '#ef4444' }}>
                   {isOnline ? 'Online' : 'Offline'}
                 </span>
               </div>
@@ -648,18 +648,18 @@ const DoctorDashboardPage = () => {
           style={{ background: 'linear-gradient(135deg, rgba(59,130,246,0.15), rgba(6,182,212,0.08))' }}>
           <div className="absolute inset-0 pointer-events-none">
             <div className="absolute top-0 right-0 w-64 h-64 opacity-5"
-              style={{ background: 'radial-gradient(circle, #3b82f6, transparent)' }} />
+              style={{ background: 'radial-gradient(circle, #1B6B45, transparent)' }} />
           </div>
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-6">
               {/* Avatar */}
               <div className="relative">
                 <div className="w-20 h-20 rounded-2xl flex items-center justify-center text-2xl font-bold text-white shadow-2xl"
-                  style={{ background: 'linear-gradient(135deg, #3b82f6, #06b6d4)' }}>
+                  style={{ background: 'linear-gradient(135deg, #1B6B45, #06b6d4)' }}>
                   {initials}
                 </div>
                 <span className="absolute -bottom-1 -right-1 w-5 h-5 rounded-full border-2 border-slate-900"
-                  style={{ background: isOnline ? '#10b981' : '#64748b' }} />
+                  style={{ background: isOnline ? '#1B6B45' : '#64748b' }} />
               </div>
 
               {/* Info */}
@@ -667,7 +667,7 @@ const DoctorDashboardPage = () => {
                 <div className="flex flex-wrap items-center gap-3 mb-1">
                   <h1 className="text-2xl font-bold text-white">Dr. {doctorName.replace(/^Dr\.?\s*/i, '')}</h1>
                   {isVerified && (
-                    <Badge color="#10b981">
+                    <Badge color="#1B6B45">
                       <ShieldCheckIcon /> Verified
                     </Badge>
                   )}
@@ -721,7 +721,7 @@ const DoctorDashboardPage = () => {
                 onClick={() => setActiveTab(id)}
                 className="flex-1 py-2 rounded-lg text-xs font-semibold transition-all"
                 style={{
-                  background: activeTab === id ? 'linear-gradient(135deg, #3b82f6, #06b6d4)' : 'transparent',
+                  background: activeTab === id ? 'linear-gradient(135deg, #1B6B45, #06b6d4)' : 'transparent',
                   color: activeTab === id ? 'white' : '#94a3b8',
                 }}
               >
@@ -736,10 +736,10 @@ const DoctorDashboardPage = () => {
 
               {/* Stat cards */}
               <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-                <StatCard icon={Activity} label="Consultations" value="0" sub="This month" color="#3b82f6" />
+                <StatCard icon={Activity} label="Consultations" value="0" sub="This month" color="#1B6B45" />
                 <StatCard icon={Users} label="Patients" value="0" sub="Total served" color="#8b5cf6" />
                 <StatCard icon={Star} label="Rating" value={`${rating}.0`} sub="Out of 5.0" color="#f59e0b" />
-                <StatCard icon={TrendingUp} label="Earnings" value="₦0" sub="Activates after first session" color="#10b981" />
+                <StatCard icon={TrendingUp} label="Earnings" value="₦0" sub="Activates after first session" color="#1B6B45" />
               </div>
 
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
@@ -755,15 +755,15 @@ const DoctorDashboardPage = () => {
                     <span className="text-xs px-2.5 py-1 rounded-full font-semibold"
                       style={{
                         background: isOnline ? 'rgba(16,185,129,0.15)' : 'rgba(239,68,68,0.15)',
-                        color: isOnline ? '#10b981' : '#ef4444',
+                        color: isOnline ? '#1B6B45' : '#ef4444',
                       }}>
                       {isOnline ? '● Online' : '● Offline'}
                     </span>
                   </div>
                   <div className="space-y-5">
                     {[
-                      { key: 'chat', icon: MessageCircle, label: 'Chat Consultations', color: '#3b82f6' },
-                      { key: 'voice', icon: Phone, label: 'Voice Calls', color: '#10b981' },
+                      { key: 'chat', icon: MessageCircle, label: 'Chat Consultations', color: '#1B6B45' },
+                      { key: 'voice', icon: Phone, label: 'Voice Calls', color: '#1B6B45' },
                       { key: 'video', icon: Video, label: 'Video Calls', color: '#8b5cf6' },
                     ].map(({ key, icon: Icon, label, color }) => (
                       <div key={key} className="flex items-center justify-between">
@@ -786,7 +786,7 @@ const DoctorDashboardPage = () => {
                   <div className="mt-6 pt-5 border-t border-white/8 space-y-2">
                     <p className="text-xs text-slate-500 uppercase tracking-wide font-semibold mb-3">Quick Actions</p>
                     {[
-                      { icon: MessageCircle, label: 'Start Chat Session', color: '#3b82f6' },
+                      { icon: MessageCircle, label: 'Start Chat Session', color: '#1B6B45' },
                       { icon: Video, label: 'Start Video Call', color: '#8b5cf6' },
                       { icon: FileText, label: 'Write Prescription', color: '#f59e0b' },
                     ].map(({ icon: Icon, label, color }) => (
@@ -829,7 +829,7 @@ const DoctorDashboardPage = () => {
                       return (
                         <div key={req.id} className="px-6 py-4 flex items-center gap-4 hover:bg-white/[0.02] transition-colors">
                           <div className="w-10 h-10 rounded-xl flex items-center justify-center text-sm font-bold text-white shrink-0"
-                            style={{ background: 'linear-gradient(135deg, #3b82f6, #8b5cf6)' }}>
+                            style={{ background: 'linear-gradient(135deg, #1B6B45, #8b5cf6)' }}>
                             {req.avatar}
                           </div>
                           <div className="flex-1 min-w-0">
@@ -918,7 +918,7 @@ const DoctorDashboardPage = () => {
                     {/* Avatar + basic info */}
                     <div className="flex items-start gap-4 flex-1">
                       <div className="w-14 h-14 rounded-2xl flex items-center justify-center text-lg font-bold text-white shrink-0"
-                        style={{ background: 'linear-gradient(135deg, #3b82f6, #8b5cf6)' }}>
+                        style={{ background: 'linear-gradient(135deg, #1B6B45, #8b5cf6)' }}>
                         {req.avatar}
                       </div>
                       <div className="flex-1">
@@ -944,7 +944,7 @@ const DoctorDashboardPage = () => {
                       <button
                         onClick={() => handleAccept(req)}
                         className="flex-1 sm:flex-none flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-sm font-semibold text-white transition-all hover:opacity-90"
-                        style={{ background: 'linear-gradient(135deg, #10b981, #059669)' }}
+                        style={{ background: 'linear-gradient(135deg, #1B6B45, #059669)' }}
                       >
                         <CheckCircle className="w-4 h-4" /> Accept
                       </button>
@@ -1118,7 +1118,7 @@ const DoctorDashboardPage = () => {
                   { label: 'Medical License', value: currentDoctor.medical_license || '—', icon: Shield },
                   { label: 'Years of Experience', value: currentDoctor.years_experience != null ? `${currentDoctor.years_experience} years` : '—', icon: Award },
                   { label: 'Hospital / Clinic', value: currentDoctor.hospital || '—', icon: Heart },
-                  { label: 'Verification Status', value: isVerified ? 'Verified ✓' : 'Pending Verification', icon: ShieldCheckIcon2, accent: isVerified ? '#10b981' : '#f59e0b' },
+                  { label: 'Verification Status', value: isVerified ? 'Verified ✓' : 'Pending Verification', icon: ShieldCheckIcon2, accent: isVerified ? '#1B6B45' : '#f59e0b' },
                   { label: 'Average Rating', value: `${rating} / 5`, icon: Star },
                 ].map(({ label, value, icon: Icon, accent }) => (
                   <div key={label} className="flex items-center gap-4 px-6 py-4 border-b border-white/5 last:border-b-0 hover:bg-white/[0.02] transition-colors">
@@ -1137,7 +1137,7 @@ const DoctorDashboardPage = () => {
               <button
                 onClick={() => toast.info('Profile editing coming soon!')}
                 className="flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-white transition-all text-sm"
-                style={{ background: 'linear-gradient(135deg, #3b82f6, #06b6d4)', boxShadow: '0 0 20px rgba(59,130,246,0.3)' }}
+                style={{ background: 'linear-gradient(135deg, #1B6B45, #06b6d4)', boxShadow: '0 0 20px rgba(59,130,246,0.3)' }}
               >
                 <Settings className="w-4 h-4" />
                 Edit Profile

@@ -106,12 +106,12 @@ const AdminDashboardPage = () => {
       </Helmet>
 
       {/* Main Layout */}
-      <div className="h-screen w-full flex overflow-hidden bg-[#fafafa] text-slate-800 font-sans selection:bg-green-100 selection:text-green-900">
+      <div className="h-screen w-full flex overflow-hidden bg-[#FAFDFB] text-slate-800 font-sans selection:bg-green-100 selection:text-green-900">
         
         {/* ── Left Sidebar (Clinical & Operations Portal) ── */}
-        <aside className="w-[240px] bg-[#0b132b] flex flex-col flex-shrink-0 z-20 shadow-xl lg:shadow-none">
+        <aside className="w-[240px] bg-[#111312] flex flex-col flex-shrink-0 z-20 shadow-xl lg:shadow-none">
           {/* Header */}
-          <div className="bg-[#131d3a] p-4 flex items-center justify-between cursor-pointer hover:bg-[#1a2546] transition-colors">
+          <div className="bg-[#111312] p-4 flex items-center justify-between cursor-pointer hover:bg-[#1A1D1B] transition-colors">
             <div>
               <h2 className="text-white font-semibold text-sm">Emergencycare360</h2>
               <p className="text-slate-400 text-xs mt-0.5">Clinical Operations</p>
@@ -125,8 +125,8 @@ const AdminDashboardPage = () => {
             <div className="px-3 mb-2">
               <span className="text-[10px] font-bold text-slate-500 tracking-widest uppercase">Emergency System</span>
             </div>
-            <a href="/admin/dashboard" className="w-full flex items-center gap-3 px-3 py-2 rounded-md text-sm font-medium transition-colors bg-[#219653]/10 text-white hover:bg-white/5">
-              <Home className="w-4 h-4 text-[#219653]" />
+            <a href="/admin/dashboard" className="w-full flex items-center gap-3 px-3 py-2 rounded-md text-sm font-medium transition-colors bg-[#0F5132]/10 text-white hover:bg-white/5">
+              <Home className="w-4 h-4 text-[#0F5132]" />
               <span>Operations Overview</span>
             </a>
             <a href="/dispatcher" className="w-full flex items-center gap-3 px-3 py-2 rounded-md text-sm font-medium transition-colors text-slate-300 hover:bg-white/5 hover:text-white">
@@ -167,7 +167,7 @@ const AdminDashboardPage = () => {
           </div>
 
           {/* Bottom Settings */}
-          <div className="p-3 space-y-1 mt-auto bg-[#0b132b] border-t border-white/5">
+          <div className="p-3 space-y-1 mt-auto bg-[#111312] border-t border-white/5">
             <a href="/admin/security" className="w-full flex items-center gap-3 px-3 py-2 rounded-md text-sm font-medium text-slate-300 hover:bg-white/5 hover:text-white">
               <Shield className="w-4 h-4" />
               <span>System Security</span>
@@ -194,14 +194,14 @@ const AdminDashboardPage = () => {
             <div className="flex items-center gap-5">
               {/* System Operations Toggle */}
               <div className="flex items-center gap-2">
-                <div className="w-3 h-3 bg-[#219653] rounded-full animate-pulse shadow-sm" />
-                <span className="text-sm font-semibold text-[#219653]">Operations Active</span>
+                <div className="w-3 h-3 bg-[#0F5132] rounded-full animate-pulse shadow-sm" />
+                <span className="text-sm font-semibold text-[#0F5132]">Operations Active</span>
               </div>
 
               {/* Verified Badge */}
-              <div className="flex items-center gap-1.5 border border-[#219653]/30 bg-[#219653]/5 px-3 py-1.5 rounded-full">
-                <CheckCircle2 className="w-3.5 h-3.5 text-[#219653]" />
-                <span className="text-xs font-semibold text-[#219653]">HIPAA Audits Enabled</span>
+              <div className="flex items-center gap-1.5 border border-[#0F5132]/30 bg-[#0F5132]/5 px-3 py-1.5 rounded-full">
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#0F5132]" />
+                <span className="text-xs font-semibold text-[#0F5132]">HIPAA Audits Enabled</span>
               </div>
 
               {/* Actions & Alerts */}
@@ -231,7 +231,7 @@ const AdminDashboardPage = () => {
                     style={{ background: 'radial-gradient(circle at top left, #0d8c47 0%, transparent 70%)' }} />
                   
                   <div className="z-10 text-center space-y-2">
-                    <Crosshair className="w-12 h-12 text-[#219653] mx-auto animate-pulse" />
+                    <Crosshair className="w-12 h-12 text-[#0F5132] mx-auto animate-pulse" />
                     <div className="text-white font-mono text-sm font-semibold tracking-wider">Active GPS Tracking</div>
                     <div className="text-slate-400 text-xs font-mono">12 Responders Integrated</div>
                   </div>
@@ -245,7 +245,7 @@ const AdminDashboardPage = () => {
                     Verify healthcare licenses, dispatch mobile medical response fleets, and manage patient consultation channels in strict adherence to HIPAA patient record security guidelines.
                   </p>
                   <div className="flex gap-2">
-                    <a href="/dispatcher" className="bg-[#219653] hover:bg-[#1e874b] text-white px-5 py-2.5 rounded text-sm font-semibold transition-colors">
+                    <a href="/dispatcher" className="bg-[#0F5132] hover:bg-[#0A3B24] text-white px-5 py-2.5 rounded text-sm font-semibold transition-colors">
                       Open Dispatch Portal
                     </a>
                   </div>
@@ -266,7 +266,7 @@ const AdminDashboardPage = () => {
                 </div>
                 <div className="p-4 border border-gray-100 rounded-xl bg-white shadow-sm">
                   <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider">Registered Doctors</p>
-                  <p className="text-2xl font-bold text-[#219653] mt-1">{totalDoctors}</p>
+                  <p className="text-2xl font-bold text-[#0F5132] mt-1">{totalDoctors}</p>
                   <p className="text-[10px] text-gray-400 mt-0.5">48 Verified • 4 Pending</p>
                 </div>
                 <div className="p-4 border border-gray-100 rounded-xl bg-white shadow-sm">
@@ -336,7 +336,7 @@ const AdminDashboardPage = () => {
                         <select
                           value={selectedPatientId}
                           onChange={(e) => setSelectedPatientId(e.target.value)}
-                          className="w-full text-sm rounded-lg border border-gray-200 bg-white p-2.5 outline-none focus:border-[#219653] focus:ring-1 focus:ring-[#219653]"
+                          className="w-full text-sm rounded-lg border border-gray-200 bg-white p-2.5 outline-none focus:border-[#0F5132] focus:ring-1 focus:ring-[#0F5132]"
                         >
                           <option value="">-- Choose Patient --</option>
                           {patients.map(p => (
@@ -350,7 +350,7 @@ const AdminDashboardPage = () => {
                         <select
                           value={selectedDoctorId}
                           onChange={(e) => setSelectedDoctorId(e.target.value)}
-                          className="w-full text-sm rounded-lg border border-gray-200 bg-white p-2.5 outline-none focus:border-[#219653] focus:ring-1 focus:ring-[#219653]"
+                          className="w-full text-sm rounded-lg border border-gray-200 bg-white p-2.5 outline-none focus:border-[#0F5132] focus:ring-1 focus:ring-[#0F5132]"
                         >
                           <option value="">-- Choose Doctor --</option>
                           {availableDoctorsForAssignment.map(d => (
@@ -361,7 +361,7 @@ const AdminDashboardPage = () => {
 
                       <button
                         type="submit"
-                        className="w-full py-2.5 bg-[#219653] hover:bg-[#1e874b] text-white rounded-lg text-sm font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm"
+                        className="w-full py-2.5 bg-[#0F5132] hover:bg-[#0A3B24] text-white rounded-lg text-sm font-semibold flex items-center justify-center gap-1.5 transition-colors shadow-sm"
                       >
                         <UserPlus className="w-4 h-4" /> Assign Consultant
                       </button>
@@ -445,7 +445,7 @@ const AdminDashboardPage = () => {
             </div>
           </div>
 
-          <div className="bg-[#fafafa] border border-gray-100 rounded-lg p-4 space-y-2.5">
+          <div className="bg-[#FAFDFB] border border-gray-100 rounded-lg p-4 space-y-2.5">
             <h5 className="text-[10px] font-bold text-gray-500 tracking-wider uppercase flex items-center gap-1">
               <Activity className="w-3.5 h-3.5 text-gray-400" /> Recent HIPAA Audits
             </h5>

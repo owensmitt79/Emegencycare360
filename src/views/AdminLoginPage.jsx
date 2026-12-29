@@ -52,19 +52,19 @@ const AdminLoginPage = () => {
         <meta name="description" content="Admin login portal for Emergencycare360 system management." />
       </Helmet>
 
-      <div className="relative min-h-screen flex flex-col font-sans selection:bg-green-100 selection:text-green-900 bg-[#0f172a]">
+      <div className="relative min-h-screen flex flex-col font-sans selection:bg-green-100 selection:text-green-900 bg-[#0A3B24]">
         
         {/* Animated Background Effect */}
         <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
           <motion.div 
             animate={{ scale: [1, 1.2, 1], opacity: [0.15, 0.3, 0.15] }}
             transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute -top-[20%] -left-[10%] w-[60%] h-[60%] rounded-full bg-gradient-to-br from-[#219653] to-blue-600 blur-[120px] mix-blend-screen"
+            className="absolute -top-[20%] -left-[10%] w-[60%] h-[60%] rounded-full bg-gradient-to-br from-[#0F5132] to-blue-600 blur-[120px] mix-blend-screen"
           />
           <motion.div 
             animate={{ scale: [1, 1.3, 1], opacity: [0.15, 0.25, 0.15] }}
             transition={{ duration: 10, repeat: Infinity, ease: "easeInOut", delay: 1 }}
-            className="absolute top-[30%] -right-[10%] w-[50%] h-[60%] rounded-full bg-gradient-to-tl from-blue-600 to-[#219653] blur-[120px] mix-blend-screen"
+            className="absolute top-[30%] -right-[10%] w-[50%] h-[60%] rounded-full bg-gradient-to-tl from-blue-600 to-[#0F5132] blur-[120px] mix-blend-screen"
           />
           <div className="absolute inset-0 bg-slate-900/40 backdrop-blur-[1px]"></div>
         </div>
@@ -110,7 +110,7 @@ const AdminLoginPage = () => {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="admin@example.com"
-                  className="w-full px-4 py-3.5 rounded-xl bg-gray-50 border border-gray-200 text-gray-900 text-sm placeholder-gray-400 focus:outline-none focus:border-[#219653] focus:ring-2 focus:ring-[#219653]/20 transition-all focus:bg-white"
+                  className="w-full px-4 py-3.5 rounded-xl bg-gray-50 border border-gray-200 text-gray-900 text-sm placeholder-gray-400 focus:outline-none focus:border-[#0F5132] focus:ring-2 focus:ring-[#0F5132]/20 transition-all focus:bg-white"
                 />
               </div>
 
@@ -120,7 +120,7 @@ const AdminLoginPage = () => {
                   <label className="block text-sm font-bold text-gray-700" htmlFor="admin-password">
                     Password
                   </label>
-                  <Link href="/admin/forgot-password" className="text-sm font-bold text-[#219653] hover:text-[#1e874b] transition-colors">
+                  <Link href="/admin/forgot-password" className="text-sm font-bold text-[#0F5132] hover:text-[#0A3B24] transition-colors">
                     Forgot password?
                   </Link>
                 </div>
@@ -133,7 +133,7 @@ const AdminLoginPage = () => {
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     placeholder="••••••••"
-                    className="w-full pl-4 pr-12 py-3.5 rounded-xl bg-gray-50 border border-gray-200 text-gray-900 text-sm placeholder-gray-400 focus:outline-none focus:border-[#219653] focus:ring-2 focus:ring-[#219653]/20 transition-all focus:bg-white"
+                    className="w-full pl-4 pr-12 py-3.5 rounded-xl bg-gray-50 border border-gray-200 text-gray-900 text-sm placeholder-gray-400 focus:outline-none focus:border-[#0F5132] focus:ring-2 focus:ring-[#0F5132]/20 transition-all focus:bg-white"
                   />
                   <button
                     type="button"
@@ -150,7 +150,7 @@ const AdminLoginPage = () => {
                 type="submit"
                 disabled={isLoading}
                 id="admin-login-btn"
-                className="w-full flex items-center justify-center gap-2 py-3.5 rounded-xl font-bold text-white text-sm bg-[#219653] hover:bg-[#1e874b] transition-all disabled:opacity-70 disabled:cursor-not-allowed mt-6 shadow-lg shadow-green-600/20 hover:shadow-green-600/40 hover:-translate-y-0.5"
+                className="w-full flex items-center justify-center gap-2 py-3.5 rounded-xl font-bold text-white text-sm bg-[#0F5132] hover:bg-[#0A3B24] transition-all disabled:opacity-70 disabled:cursor-not-allowed mt-6 shadow-lg shadow-green-600/20 hover:shadow-green-600/40 hover:-translate-y-0.5"
               >
                 {isLoading ? (
                   <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin" />
@@ -162,7 +162,7 @@ const AdminLoginPage = () => {
 
             <div className="mt-8 pt-6 border-t border-gray-100 flex items-center justify-center gap-2 text-sm text-gray-500 font-medium">
               Are you a doctor? 
-              <Link href="/doctors/login" className="text-[#219653] font-bold hover:text-[#1e874b] transition-colors">
+              <Link href="/doctors/login" className="text-[#0F5132] font-bold hover:text-[#0A3B24] transition-colors">
                 Doctor Portal
               </Link>
             </div>

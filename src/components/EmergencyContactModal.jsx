@@ -33,7 +33,7 @@ const EmergencyContactModal = ({ isOpen, onClose }) => {
           </Button>
           <Button
             asChild
-            className="w-full h-14 bg-[#3B82F6] hover:bg-[#1E3A8A] text-white shadow-md hover:shadow-lg transition-all duration-200 active:scale-[0.98] text-base font-semibold"
+            className="w-full h-14 bg-[#1B6B45] hover:bg-[#1E3A8A] text-white shadow-md hover:shadow-lg transition-all duration-200 active:scale-[0.98] text-base font-semibold"
           >
             <a href="https://wa.me/2347038787313" target="_blank" rel="noopener noreferrer">
               <MessageCircle className="w-5 h-5 mr-2" />

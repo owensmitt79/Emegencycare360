@@ -31,12 +31,12 @@ const SystemSecurityPage = () => {
       </Helmet>
 
       {/* Main Layout */}
-      <div className="h-screen w-full flex overflow-hidden bg-[#fafafa] text-slate-800 font-sans selection:bg-green-100 selection:text-green-900">
+      <div className="h-screen w-full flex overflow-hidden bg-[#FAFDFB] text-slate-800 font-sans selection:bg-green-100 selection:text-green-900">
         
         {/* ── Left Sidebar (Clinical & Operations Portal) ── */}
-        <aside className="w-[240px] bg-[#0b132b] flex flex-col flex-shrink-0 z-20 shadow-xl lg:shadow-none">
+        <aside className="w-[240px] bg-[#111312] flex flex-col flex-shrink-0 z-20 shadow-xl lg:shadow-none">
           {/* Header */}
-          <div className="bg-[#131d3a] p-4 flex items-center justify-between cursor-pointer hover:bg-[#1a2546] transition-colors">
+          <div className="bg-[#111312] p-4 flex items-center justify-between cursor-pointer hover:bg-[#1A1D1B] transition-colors">
             <div>
               <h2 className="text-white font-semibold text-sm">Emergencycare360</h2>
               <p className="text-slate-400 text-xs mt-0.5">Clinical Operations</p>
@@ -90,9 +90,9 @@ const SystemSecurityPage = () => {
           </div>
 
           {/* Bottom Settings */}
-          <div className="p-3 space-y-1 mt-auto bg-[#0b132b] border-t border-white/5">
-            <a href="/admin/security" className="w-full flex items-center gap-3 px-3 py-2 rounded-md text-sm font-medium transition-colors bg-[#219653]/10 text-white hover:bg-white/5">
-              <Shield className="w-4 h-4 text-[#219653]" />
+          <div className="p-3 space-y-1 mt-auto bg-[#111312] border-t border-white/5">
+            <a href="/admin/security" className="w-full flex items-center gap-3 px-3 py-2 rounded-md text-sm font-medium transition-colors bg-[#0F5132]/10 text-white hover:bg-white/5">
+              <Shield className="w-4 h-4 text-[#0F5132]" />
               <span>System Security</span>
             </a>
           </div>
@@ -111,14 +111,14 @@ const SystemSecurityPage = () => {
             <div className="flex items-center gap-5">
               {/* System Operations Toggle */}
               <div className="flex items-center gap-2">
-                <div className="w-3 h-3 bg-[#219653] rounded-full animate-pulse shadow-sm" />
-                <span className="text-sm font-semibold text-[#219653]">Operations Active</span>
+                <div className="w-3 h-3 bg-[#0F5132] rounded-full animate-pulse shadow-sm" />
+                <span className="text-sm font-semibold text-[#0F5132]">Operations Active</span>
               </div>
 
               {/* Verified Badge */}
-              <div className="flex items-center gap-1.5 border border-[#219653]/30 bg-[#219653]/5 px-3 py-1.5 rounded-full">
-                <CheckCircle2 className="w-3.5 h-3.5 text-[#219653]" />
-                <span className="text-xs font-semibold text-[#219653]">HIPAA Audits Enabled</span>
+              <div className="flex items-center gap-1.5 border border-[#0F5132]/30 bg-[#0F5132]/5 px-3 py-1.5 rounded-full">
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#0F5132]" />
+                <span className="text-xs font-semibold text-[#0F5132]">HIPAA Audits Enabled</span>
               </div>
 
               {/* Profile details */}
@@ -152,7 +152,7 @@ const SystemSecurityPage = () => {
                 {/* HIPAA PHI Cipher Status */}
                 <div className="p-6 border border-gray-100 rounded-xl bg-white shadow-sm space-y-4">
                   <h3 className="text-sm font-bold text-gray-800 uppercase tracking-wider flex items-center gap-1.5">
-                    <Shield className="w-4.5 h-4.5 text-[#219653]" /> PHI Cryptography Profile
+                    <Shield className="w-4.5 h-4.5 text-[#0F5132]" /> PHI Cryptography Profile
                   </h3>
                   
                   <div className="space-y-3 text-xs">
@@ -184,7 +184,7 @@ const SystemSecurityPage = () => {
                         type="number" 
                         value={lockoutThreshold}
                         onChange={e => setLockoutThreshold(parseInt(e.target.value))}
-                        className="w-full text-sm rounded-lg border border-gray-200 p-2.5 outline-none focus:border-[#219653] focus:ring-1 focus:ring-[#219653]"
+                        className="w-full text-sm rounded-lg border border-gray-200 p-2.5 outline-none focus:border-[#0F5132] focus:ring-1 focus:ring-[#0F5132]"
                       />
                       <span className="text-[10px] text-gray-400 mt-1 block">Account will lock for 30 minutes after reaching the threshold.</span>
                     </div>
@@ -195,7 +195,7 @@ const SystemSecurityPage = () => {
                         type="number" 
                         value={idleTimeout}
                         onChange={e => setIdleTimeout(parseInt(e.target.value))}
-                        className="w-full text-sm rounded-lg border border-gray-200 p-2.5 outline-none focus:border-[#219653] focus:ring-1 focus:ring-[#219653]"
+                        className="w-full text-sm rounded-lg border border-gray-200 p-2.5 outline-none focus:border-[#0F5132] focus:ring-1 focus:ring-[#0F5132]"
                       />
                     </div>
                   </div>
@@ -214,14 +214,14 @@ const SystemSecurityPage = () => {
                       type="checkbox" 
                       checked={enforceMfa}
                       onChange={e => setEnforceMfa(e.target.checked)}
-                      className="w-4 h-4 accent-[#219653]"
+                      className="w-4 h-4 accent-[#0F5132]"
                     />
                   </div>
                 </div>
 
                 <button 
                   type="submit"
-                  className="w-full py-3 bg-[#219653] hover:bg-[#1e874b] text-white rounded-lg text-sm font-semibold transition-colors shadow-sm"
+                  className="w-full py-3 bg-[#0F5132] hover:bg-[#0A3B24] text-white rounded-lg text-sm font-semibold transition-colors shadow-sm"
                 >
                   Apply Security Settings
                 </button>
@@ -244,7 +244,7 @@ const SystemSecurityPage = () => {
             </p>
           </div>
 
-          <div className="bg-[#fafafa] border border-gray-100 rounded-lg p-4 space-y-2">
+          <div className="bg-[#FAFDFB] border border-gray-100 rounded-lg p-4 space-y-2">
             <h5 className="text-[10px] font-bold text-gray-500 tracking-wider uppercase">Key Vault</h5>
             <p className="text-[10px] text-gray-400 leading-normal">
               Secret keys are stored securely in memory environment vaults and not compiled in static bundles.
